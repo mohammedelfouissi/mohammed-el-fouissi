@@ -1,0 +1,469 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "experience": "Expérience",
+    "skills": "Compétences",
+    "projects": "Projets",
+    "lab": "Laboratoire",
+    "journal": "Journal",
+    "education": "Formation",
+    "contact": "Contact"
+  },
+  "theme": {
+    "dark": "Mode sombre",
+    "light": "Mode clair",
+    "toggle": "Changer de thème"
+  },
+  "language": {
+    "label": "Langue",
+    "fr": "Français",
+    "en": "English"
+  },
+  "hero": {
+    "headline": "Concevoir l'intelligence.\nConstruire des systèmes qui pensent.",
+    "description": "Étudiant en Intelligence Artificielle, je m'intéresse au Machine Learning, à la Data Science et au développement de systèmes intelligents. J'aime transformer des problématiques complexes en solutions techniques concrètes.",
+    "name": "Mohammed El Fouissi",
+    "role": "Intelligence Artificielle | Machine Learning | Data Science",
+    "location": "Casablanca, Maroc",
+    "status": "En recherche d'un stage PFE en Data & IA",
+    "cta": {
+      "projects": "Explorer mes projets",
+      "cv": "Télécharger mon CV",
+      "contact": "Me contacter"
+    }
+  },
+  "about": {
+    "title": "Au-delà du code.",
+    "subtitle": "Philosophie d'ingénierie",
+    "philosophy": "Je crois qu'il faut comprendre le problème avant de choisir un algorithme, comprendre l'algorithme avant de l'implémenter, et comprendre le système avant de le déployer.",
+    "description": "Étudiant en Master d'Intelligence Artificielle à la Faculté des Sciences Ben M'Sik (FSBM) de Casablanca, je me concentre sur le Machine Learning, la Data Science, le Deep Learning, la Computer Vision et l'IA Générative. Mon expérience pratique s'appuie sur des stages en Data Science et en développement Full Stack, ainsi que sur plusieurs projets appliqués en IA.",
+    "principles": {
+      "analytical": {
+        "title": "Pensée analytique",
+        "description": "Décomposer les problèmes complexes en composants compréhensibles et résolvables."
+      },
+      "problem_solving": {
+        "title": "Résolution de problèmes",
+        "description": "Trouver des solutions pratiques et élégantes à des défis techniques concrets."
+      },
+      "discipline": {
+        "title": "Discipline d'ingénierie",
+        "description": "Appliquer des méthodologies rigoureuses et des bonnes pratiques dans chaque projet."
+      },
+      "learning": {
+        "title": "Apprentissage continu",
+        "description": "Rester curieux et s'adapter aux nouvelles technologies et méthodologies."
+      }
+    }
+  },
+  "experience": {
+    "title": "Parcours professionnel",
+    "subtitle": "Expérience pratique en Data Science et développement",
+    "positions": {
+      "ighanimen": {
+        "title": "Data Scientist — Stagiaire",
+        "company": "IGhanimen",
+        "period": "2025 · 4 mois",
+        "responsibilities": [
+          "Analyse et préparation de données pour des projets de Data Science",
+          "Construction et évaluation de modèles de Machine Learning avec Python",
+          "Manipulation et modélisation de données avec Pandas, NumPy et Scikit-learn"
+        ],
+        "technologies": ["Python", "Pandas", "NumPy", "Scikit-learn", "Machine Learning"]
+      },
+      "mdez": {
+        "title": "Développeur Full Stack — Stagiaire",
+        "company": "MDEZ Tech SARL",
+        "period": "2024 · 3 mois",
+        "responsibilities": [
+          "Développement d'applications web full-stack",
+          "Création d'interfaces frontend et logique backend",
+          "Conception et intégration d'APIs",
+          "Intégration de bases de données relationnelles"
+        ],
+        "technologies": ["HTML/CSS", "JavaScript", "PHP", "MySQL", "API REST"]
+      }
+    }
+  },
+  "skills": {
+    "title": "Expertise technique",
+    "subtitle": "Compétences développées à travers projets et formations",
+    "categories": {
+      "programming": {
+        "title": "Programmation",
+        "skills": ["Python", "SQL"]
+      },
+      "data_science": {
+        "title": "Data Science",
+        "skills": ["Pandas", "NumPy", "Data Analysis", "Data Visualization", "Power BI", "DAX"]
+      },
+      "machine_learning": {
+        "title": "Machine Learning",
+        "skills": ["Scikit-learn", "Modélisation prédictive", "Machine Learning"]
+      },
+      "deep_learning": {
+        "title": "Deep Learning",
+        "skills": ["TensorFlow", "Keras", "PyTorch", "CNN", "Transfer Learning"]
+      },
+      "computer_vision": {
+        "title": "Computer Vision",
+        "skills": ["OpenCV", "YOLO", "Classification d'images", "Détection d'objets", "OCR"]
+      },
+      "generative_ai": {
+        "title": "IA Générative",
+        "skills": ["LLMs", "RAG", "LangChain", "Embeddings", "Bases vectorielles"]
+      },
+      "devops": {
+        "title": "Développement & Déploiement",
+        "skills": ["FastAPI", "Git", "GitHub", "Docker", "MySQL", "SQLAlchemy"]
+      }
+    }
+  },
+  "projects": {
+    "title": "Projets sélectionnés",
+    "subtitle": "Solutions d'IA appliquées à des problèmes concrets",
+    "view_details": "Voir le détail",
+    "back_to_projects": "Retour aux projets",
+    "case_study": "Étude de cas",
+    "overview": "Vue d'ensemble",
+    "problem": "Problématique",
+    "objectives": "Objectifs",
+    "architecture": "Architecture technique",
+    "data": "Données & prétraitement",
+    "methodology": "Méthodologie",
+    "algorithms": "Algorithmes & modèles",
+    "technologies": "Technologies utilisées",
+    "challenges": "Défis d'implémentation",
+    "results": "Résultats",
+    "limitations": "Limitations",
+    "improvements": "Améliorations possibles",
+    "repository": "Dépôt GitHub",
+    "demo": "Démo en ligne",
+    "not_available": "Non disponible",
+    "items": {
+      "agricultural_assistant": {
+        "title": "Assistant Agricole Intelligent",
+        "category": "IA Générative / Computer Vision / RAG",
+        "short_description": "Assistant intelligent combinant classification d'images et RAG pour résoudre des problèmes agricoles.",
+        "overview": "Un assistant agricole intelligent qui combine la classification d'images et le Retrieval-Augmented Generation (RAG) pour identifier et résoudre des problématiques agricoles.",
+        "problem": "Les agriculteurs ont besoin d'outils accessibles pour diagnostiquer les maladies des plantes et obtenir des recommandations personnalisées basées sur des données fiables.",
+        "objectives": "Développer un système capable de classifier des images de plantes, d'extraire des informations pertinentes de documents agricoles, et de générer des réponses contextualisées via un LLM.",
+        "architecture_details": [
+          "Modèle de classification d'images",
+          "Traitement de documents",
+          "Génération d'embeddings",
+          "Base de données vectorielle",
+          "Pipeline de retrieval",
+          "Génération de réponses via LLM"
+        ],
+        "technologies_list": ["Python", "LangChain", "LLMs", "Base vectorielle"],
+        "challenges_text": "L'intégration de la vision par ordinateur avec un pipeline RAG nécessite une orchestration soignée entre les composants et une gestion efficace du contexte pour le LLM.",
+        "limitations_text": "Les performances dépendent de la qualité et de la diversité du jeu de données d'entraînement ainsi que de la complétude de la base documentaire.",
+        "improvements_text": "Enrichissement de la base documentaire, support multilingue, et intégration de données météorologiques pour des recommandations plus précises."
+      },
+      "predictive_maintenance": {
+        "title": "Maintenance Prédictive — Détection de Défauts de Roulements",
+        "category": "Machine Learning / Traitement du Signal",
+        "short_description": "Pipeline de maintenance prédictive analysant des signaux vibratoires haute fréquence à 20 kHz.",
+        "overview": "Un pipeline complet de maintenance prédictive industrielle qui analyse des signaux vibratoires haute fréquence échantillonnés à 20 kHz pour détecter des défauts de roulements.",
+        "problem": "La détection précoce de défaillances mécaniques dans les roulements est essentielle pour éviter des pannes coûteuses et des arrêts de production non planifiés.",
+        "objectives": "Construire un pipeline capable de prétraiter des signaux vibratoires, d'en extraire des caractéristiques pertinentes, et de classifier l'état de santé des roulements.",
+        "architecture_details": [
+          "Prétraitement du signal",
+          "Transformée de Fourier rapide (FFT)",
+          "Analyse du spectre d'enveloppe",
+          "Extraction de caractéristiques",
+          "RMS & Kurtosis",
+          "Étiquetage de séries temporelles",
+          "Gestion du déséquilibre de classes",
+          "Classification de l'état des roulements"
+        ],
+        "technologies_list": ["Python", "Scikit-learn", "Pandas", "Traitement du signal"],
+        "challenges_text": "Le traitement de signaux haute fréquence à 20 kHz requiert des techniques spécialisées d'extraction de caractéristiques et une gestion attentive du déséquilibre de classes.",
+        "limitations_text": "Le modèle est entraîné sur un type spécifique de roulements. La généralisation à d'autres équipements nécessiterait des données supplémentaires.",
+        "improvements_text": "Intégration de techniques de deep learning pour l'extraction automatique de caractéristiques et mise en place d'un système de monitoring en temps réel."
+      },
+      "text_to_sql": {
+        "title": "Assistant Conversationnel Text-to-SQL",
+        "category": "IA Générative / Applications LLM",
+        "short_description": "Système conversationnel convertissant des questions en langage naturel en requêtes SQL.",
+        "overview": "Un système conversationnel qui convertit des questions en langage naturel en requêtes SQL adaptées au schéma d'une base de données.",
+        "problem": "L'accès aux données stockées dans des bases de données relationnelles nécessite des compétences en SQL, ce qui représente une barrière pour les utilisateurs non techniques.",
+        "objectives": "Créer un assistant capable de comprendre des questions en langage naturel, de générer des requêtes SQL sécurisées et d'exécuter ces requêtes de manière contrôlée.",
+        "architecture_details": [
+          "Entrée en langage naturel",
+          "Sélection du contexte de schéma",
+          "Génération SQL via LLM",
+          "Validation de la syntaxe SQL",
+          "Exécution sécurisée de la requête",
+          "Réponse structurée"
+        ],
+        "technologies_list": ["Python", "LangChain", "LLMs", "MySQL", "SQLAlchemy"],
+        "security_note": "L'architecture intègre des mesures de sécurité essentielles : identifiants en lecture seule, exécution limitée aux SELECT, validation AST des requêtes SQL, timeouts, et limitation du nombre de résultats.",
+        "challenges_text": "La génération de SQL sûr et syntaxiquement correct à partir de langage naturel nécessite une validation rigoureuse et des contraintes de sécurité strictes.",
+        "limitations_text": "Les requêtes complexes impliquant plusieurs jointures ou des sous-requêtes imbriquées peuvent ne pas être correctement générées.",
+        "improvements_text": "Ajout de la compréhension contextuelle multi-tours, support de schémas plus complexes, et mécanismes de feedback utilisateur."
+      },
+      "ppe_detection": {
+        "title": "Détection d'Équipements de Protection Individuelle",
+        "category": "Computer Vision / Détection d'Objets",
+        "short_description": "Modèle de détection d'objets identifiant les équipements de protection dans des images.",
+        "overview": "Un modèle de détection d'objets capable d'identifier la présence ou l'absence d'équipements de protection individuelle dans des images.",
+        "problem": "La vérification manuelle du port des équipements de protection sur les sites industriels est inefficace et sujette à erreur.",
+        "objectives": "Développer un système automatisé de détection des EPI utilisant des techniques de vision par ordinateur.",
+        "architecture_details": [
+          "Traitement d'images",
+          "Préparation du jeu de données",
+          "Entraînement YOLO",
+          "Détection d'objets",
+          "Inférence visuelle"
+        ],
+        "technologies_list": ["Python", "YOLO", "OpenCV"],
+        "challenges_text": "L'obtention d'un jeu de données diversifié et correctement annoté est un défi majeur pour la robustesse du modèle.",
+        "limitations_text": "Les performances peuvent varier selon les conditions d'éclairage, les angles de vue et les types d'EPI non représentés dans l'entraînement.",
+        "improvements_text": "Augmentation du jeu de données, détection en temps réel sur flux vidéo, et ajout d'alertes automatiques."
+      },
+      "car_price": {
+        "title": "Prédiction de Prix de Voitures d'Occasion au Maroc",
+        "category": "Machine Learning / Analyse Prédictive",
+        "short_description": "Modélisation prédictive sur un jeu de données de véhicules d'occasion du marché marocain.",
+        "overview": "Un projet de modélisation prédictive utilisant un jeu de données de véhicules d'occasion du marché marocain pour estimer les prix de vente.",
+        "problem": "L'estimation du prix d'un véhicule d'occasion au Maroc est souvent subjective et manque de transparence pour les acheteurs et vendeurs.",
+        "objectives": "Construire un modèle de régression capable de prédire le prix de vente d'un véhicule en fonction de ses caractéristiques.",
+        "architecture_details": [
+          "Nettoyage de données",
+          "Analyse exploratoire (EDA)",
+          "Feature Engineering",
+          "Modélisation par régression",
+          "Évaluation du modèle"
+        ],
+        "technologies_list": ["Python", "Pandas", "Scikit-learn"],
+        "challenges_text": "Le marché marocain de l'occasion présente des spécificités locales qui nécessitent un feature engineering adapté.",
+        "limitations_text": "Le modèle reflète les tendances du marché au moment de la collecte des données et peut ne pas capturer les fluctuations récentes.",
+        "improvements_text": "Collecte de données plus récentes, intégration de variables supplémentaires, et mise en place d'un système de mise à jour périodique du modèle."
+      },
+      "license_plate": {
+        "title": "Reconnaissance de Plaques d'Immatriculation Marocaines",
+        "category": "Computer Vision / OCR",
+        "short_description": "Système de vision par ordinateur pour la reconnaissance de plaques d'immatriculation marocaines.",
+        "overview": "Un projet de vision par ordinateur focalisé sur la reconnaissance des plaques d'immatriculation de véhicules marocains.",
+        "problem": "L'automatisation de la lecture des plaques d'immatriculation marocaines présente des défis spécifiques liés au format local et aux conditions de capture.",
+        "objectives": "Développer un système capable de détecter et de lire les plaques d'immatriculation marocaines dans des images.",
+        "architecture_details": [
+          "Détection de plaques",
+          "Segmentation de caractères",
+          "Reconnaissance optique de caractères (OCR)",
+          "Post-traitement"
+        ],
+        "technologies_list": ["Python", "PyTorch", "OCR"],
+        "challenges_text": "Les plaques marocaines ont un format spécifique avec des caractères arabes et latins qui nécessitent un traitement adapté.",
+        "limitations_text": "Les conditions variables de capture (angle, éclairage, occlusion partielle) affectent les performances du système.",
+        "improvements_text": "Entraînement sur un jeu de données plus large, optimisation pour le traitement en temps réel, et support de différents formats de plaques."
+      },
+      "commercial_dashboard": {
+        "title": "Dashboard de Performance Commerciale",
+        "category": "Data Analytics / Business Intelligence",
+        "short_description": "Tableau de bord pour l'analyse et la visualisation d'indicateurs de performance commerciale.",
+        "overview": "Un tableau de bord conçu pour analyser et visualiser les indicateurs clés de performance commerciale.",
+        "problem": "Le suivi de la performance commerciale nécessite une visualisation claire et interactive des indicateurs clés pour faciliter la prise de décision.",
+        "objectives": "Concevoir un tableau de bord interactif permettant de suivre, analyser et visualiser les KPIs commerciaux.",
+        "architecture_details": [
+          "Modélisation de données",
+          "Mesures DAX",
+          "Visualisations interactives",
+          "Filtres et segments"
+        ],
+        "technologies_list": ["Power BI", "DAX"],
+        "challenges_text": "La conception d'un modèle de données efficace et de mesures DAX pertinentes pour répondre aux besoins métier.",
+        "limitations_text": "Le tableau de bord est basé sur un jeu de données spécifique et nécessiterait une adaptation pour d'autres contextes commerciaux.",
+        "improvements_text": "Ajout de prédictions intégrées, automatisation de l'actualisation des données, et extension à d'autres dimensions d'analyse."
+      }
+    }
+  },
+  "lab": {
+    "title": "En cours d'exploration.",
+    "subtitle": "Sujets et technologies que j'explore actuellement",
+    "disclaimer": "Ces sujets représentent mes explorations actuelles, pas des expertises professionnelles acquises.",
+    "topics": {
+      "deep_learning": {
+        "title": "Architectures Deep Learning",
+        "description": "Étude des architectures avancées de réseaux de neurones profonds."
+      },
+      "vae": {
+        "title": "Autoencodeurs Variationnels",
+        "description": "Exploration des modèles génératifs basés sur l'inférence variationnelle."
+      },
+      "generative_ai": {
+        "title": "IA Générative",
+        "description": "Compréhension des modèles de génération de contenu et leurs applications."
+      },
+      "llm": {
+        "title": "Grands Modèles de Langage",
+        "description": "Étude du fonctionnement et de l'application des LLMs."
+      },
+      "rag": {
+        "title": "Retrieval-Augmented Generation",
+        "description": "Architectures combinant recherche documentaire et génération de texte."
+      },
+      "mlops": {
+        "title": "MLOps & DLOps",
+        "description": "Pratiques de déploiement et de maintenance de modèles en production."
+      },
+      "distributed": {
+        "title": "Traitement Distribué",
+        "description": "Technologies de traitement de données à grande échelle."
+      },
+      "optimization": {
+        "title": "Optimisation de Modèles",
+        "description": "Techniques d'optimisation et de compression de modèles pour le déploiement."
+      }
+    }
+  },
+  "journal": {
+    "title": "Journal technique",
+    "subtitle": "Réflexions et explorations techniques",
+    "draft_notice": "Brouillon — contenu en cours de rédaction",
+    "read_more": "Lire la suite",
+    "articles": {
+      "vae": {
+        "title": "Comprendre les Autoencodeurs Variationnels",
+        "summary": "Introduction aux fondements mathématiques et à l'intuition derrière les VAE.",
+        "status": "draft"
+      },
+      "data_to_ml": {
+        "title": "Des données brutes au Machine Learning en production",
+        "summary": "Le parcours complet d'un projet ML, de la collecte de données au déploiement.",
+        "status": "draft"
+      },
+      "rag": {
+        "title": "Comment fonctionnent les architectures RAG",
+        "summary": "Architecture et implémentation des systèmes de Retrieval-Augmented Generation.",
+        "status": "draft"
+      },
+      "predictive_maintenance": {
+        "title": "Comprendre la maintenance prédictive",
+        "summary": "Principes et méthodes de la maintenance prédictive basée sur les données.",
+        "status": "draft"
+      },
+      "reliable_ai": {
+        "title": "Concevoir des systèmes IA fiables",
+        "summary": "Bonnes pratiques pour construire des systèmes d'intelligence artificielle robustes et fiables.",
+        "status": "draft"
+      },
+      "model_evaluation": {
+        "title": "Évaluation de modèles de Machine Learning",
+        "summary": "Méthodes et métriques pour évaluer correctement les modèles de ML.",
+        "status": "draft"
+      }
+    }
+  },
+  "education": {
+    "title": "Formation académique",
+    "subtitle": "Parcours académique en informatique et intelligence artificielle",
+    "current": "En cours",
+    "degrees": {
+      "master": {
+        "title": "Master d'Excellence en Intelligence Artificielle",
+        "institution": "Faculté des Sciences Ben M'Sik (FSBM), Casablanca",
+        "period": "En cours",
+        "description": "Formation avancée en IA, Machine Learning, Deep Learning et systèmes intelligents."
+      },
+      "licence": {
+        "title": "Licence d'Excellence en Intelligence Artificielle",
+        "institution": "FSBM, Casablanca",
+        "period": "2024–2025",
+        "description": "Formation en fondements de l'intelligence artificielle et de la science des données."
+      },
+      "fullstack": {
+        "title": "Technicien Spécialisé — Développement Digital, Full Stack Web",
+        "institution": "OFPPT — ISTA Sefrou",
+        "period": "2023–2024",
+        "description": "Formation en développement web full-stack et technologies numériques."
+      },
+      "maintenance": {
+        "title": "Technicien — Maintenance Informatique et Réseaux",
+        "institution": "OFPPT — ISTA Sefrou",
+        "period": "2020–2021",
+        "description": "Formation en maintenance informatique, réseaux et support technique."
+      }
+    }
+  },
+  "contact": {
+    "title": "Construisons quelque chose de significatif.",
+    "subtitle": "Je suis ouvert aux opportunités de stage PFE en Data & IA",
+    "email": "elfouissimohammed@gmail.com",
+    "linkedin": "linkedin.com/in/mohammed-el-fouissi",
+    "phone": "+212 6 69 35 72 07",
+    "form": {
+      "name": "Nom complet",
+      "name_placeholder": "Votre nom",
+      "email": "Adresse e-mail",
+      "email_placeholder": "votre@email.com",
+      "subject": "Sujet",
+      "subject_placeholder": "Objet de votre message",
+      "message": "Message",
+      "message_placeholder": "Décrivez votre projet ou votre proposition...",
+      "send": "Envoyer le message",
+      "sending": "Envoi en cours...",
+      "success": "Message envoyé avec succès ! Je vous répondrai bientôt.",
+      "error": "Une erreur est survenue. Veuillez réessayer ou me contacter directement par e-mail.",
+      "rate_limit": "Trop de tentatives. Veuillez patienter avant de réessayer.",
+    "unavailable": "Le formulaire de contact n'est pas configuré pour le moment. Vous pouvez m'écrire directement à",
+      "validation": {
+        "name_required": "Le nom est requis.",
+        "email_required": "L'adresse e-mail est requise.",
+        "email_invalid": "L'adresse e-mail n'est pas valide.",
+        "subject_required": "Le sujet est requis.",
+        "message_required": "Le message est requis.",
+        "message_min": "Le message doit contenir au moins 10 caractères."
+      }
+    },
+    "download_cv": "Télécharger mon CV"
+  },
+  "footer": {
+    "role": "Intelligence Artificielle | Machine Learning | Data Science",
+    "navigation": "Navigation",
+    "rights": "Tous droits réservés.",
+    "built_with": "Conçu et développé avec passion"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Erreur",
+    "error_title": "Une erreur est survenue",
+    "error_description": "Cette page n'a pas pu être affichée. Rechargez la page ou revenez à l'accueil.",
+    "reload": "Recharger la page",
+    "back": "Retour",
+    "read_more": "En savoir plus",
+    "view_project": "Voir le projet",
+    "scroll_down": "Défiler vers le bas",
+    "not_found": "Page introuvable",
+    "not_found_description": "La page que vous recherchez n'existe pas.",
+    "go_home": "Retour à l'accueil"
+  },
+  "seo": {
+    "home": {
+      "title": "Mohammed El Fouissi — Ingénieur IA & Machine Learning",
+      "description": "Portfolio de Mohammed El Fouissi — Étudiant en Intelligence Artificielle spécialisé en Machine Learning, Data Science et développement de systèmes intelligents."
+    },
+    "projects": {
+      "title": "Projets — Mohammed El Fouissi",
+      "description": "Projets en Intelligence Artificielle, Machine Learning, Computer Vision et Data Science."
+    },
+    "contact": {
+      "title": "Contact — Mohammed El Fouissi",
+      "description": "Contactez Mohammed El Fouissi pour des opportunités de stage PFE en Data & IA."
+    }
+  },
+  "a11y": {
+    "skip_to_content": "Aller au contenu principal",
+    "main_navigation": "Navigation principale",
+    "mobile_navigation": "Navigation mobile",
+    "menu_open": "Ouvrir le menu",
+    "menu_close": "Fermer le menu",
+    "theme_toggle": "Basculer entre thème sombre et clair",
+    "language_switch": "Changer de langue",
+    "external_link": "S'ouvre dans un nouvel onglet",
+    "scroll_to_top": "Retour en haut"
+  }
+}
