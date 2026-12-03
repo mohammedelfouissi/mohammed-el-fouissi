@@ -24,6 +24,13 @@ type FormStatus = 'idle' | 'sending' | 'success' | 'error' | 'rate_limited' | 'u
 
 const rateLimiter = new RateLimiter(3, 60000);
 
+const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
+// Web3Forms access key — supplied at build time via the VITE_WEB3FORMS_ACCESS_KEY
+// environment variable (never committed; see .env.example). Web3Forms access keys
+// are submission-scoped public identifiers, but keep them in env vars so they can
+// be rotated or replaced without a code change.
+const web3formsAccessKey = import.meta.env.VITE_WEB3FORMS_ACCESS_KEY as string | undefined;
+
 export default function ContactSection() {
   const { t, i18n } = useTranslation();
   const formRef = useRef<HTMLFormElement>(null);
@@ -76,6 +83,42 @@ export default function ContactSection() {
     setStatus('sending');
 
     const endpoint = import.meta.env.VITE_CONTACT_FORM_ENDPOINT;
+
+    // Web3Forms: primary free backend. The access key comes from the build-time
+    // environment variable, so a new key never requires touching this component.
+    if (web3formsAccessKey) {
+      const controller = new AbortController();
+      const timeoutId = window.setTimeout(() => controller.abort(), 15000);
+
+      try {
+        const response = await fetch(WEB3FORMS_ENDPOINT, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({
+            access_key: web3formsAccessKey,
+            name: sanitizeInput(formData.name),
+            email: formData.email.trim(),
+            subject: sanitizeInput(formData.subject),
+            message: sanitizeInput(formData.message),
+            from_name: 'Portfolio — Mohammed El Fouissi',
+          }),
+          signal: controller.signal,
+        });
+
+        const payload: { success?: boolean; message?: string } = await response
+          .json()
+          .catch(() => ({}));
+        if (!response.ok || payload.success === false) throw new Error(payload.message || 'Failed to send');
+
+        setStatus('success');
+        setFormData({ name: '', email: '', subject: '', message: '' });
+      } catch {
+        setStatus('error');
+      } finally {
+        window.clearTimeout(timeoutId);
+      }
+      return;
+    }
 
     if (!endpoint) {
       if (import.meta.env.DEV) {
